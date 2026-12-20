@@ -48,9 +48,8 @@ Referencia rápida de atajos para OpenCode V2 (TUI).
   <a href="https://github.com/Giulianovfz/Giulianovfz/blob/main/images/atajos-teclado-opencode.png">Descargar PNG</a> ·
   <a href="https://github.com/Giulianovfz/Giulianovfz/blob/main/images/atajos-teclado-opencode.svg">Descargar SVG</a>
 </p>
-<p align="center">
-  <sub>Al pulsar un enlace se abrirá la ubicación del archivo en GitHub; ahí presiona el icono de descarga (Download raw file) para guardarlo.</sub>
-</p>
+> [!IMPORTANT]
+> Al pulsar un enlace se abrirá la ubicación del archivo en GitHub; ahí presiona el icono de descarga (Download raw file) para guardarlo.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">
