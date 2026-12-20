@@ -35,3 +35,22 @@ Soy ingeniero eléctrico y programador, me enfoco en el desarrollo de software c
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mysql/mysql-official.svg" alt="MySQL" width="80" height="40"/></a>
 <a href="https://flask.palletsprojects.com/en/2.2.x/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="80" height="40"/></a>
 </p>
+
+<br>
+
+# Recursos
+
+## Atajos de teclado de OpenCode
+
+Referencia rápida de atajos para OpenCode V2 (TUI).
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">
+    <img src="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png" alt="Referencia rápida de atajos de teclado de OpenCode V2 TUI" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">Descargar PNG</a> ·
+  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.svg">Descargar SVG</a>
+</p>
