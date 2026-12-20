@@ -45,12 +45,12 @@ Soy ingeniero eléctrico y programador, me enfoco en el desarrollo de software c
 Referencia rápida de atajos para OpenCode V2 (TUI).
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">
-    <img src="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png" alt="Referencia rápida de atajos de teclado de OpenCode V2 TUI" width="100%">
-  </a>
+  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">Descargar PNG</a> ·
+  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.svg">Descargar SVG</a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">Descargar PNG</a> ·
-  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.svg">Descargar SVG</a>
+  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">
+    <img src="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png" alt="Referencia rápida de atajos de teclado de OpenCode V2 TUI" width="100%">
+  </a>
 </p>
