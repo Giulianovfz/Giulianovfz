@@ -45,8 +45,8 @@ Soy ingeniero eléctrico y programador, me enfoco en el desarrollo de software c
 Referencia rápida de atajos para OpenCode V2 (TUI).
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.png">Descargar PNG</a> ·
-  <a href="https://raw.githubusercontent.com/Giulianovfz/Giulianovfz/refs/heads/main/images/atajos-teclado-opencode.svg">Descargar SVG</a>
+  <a href="https://github.com/Giulianovfz/Giulianovfz/blob/main/images/atajos-teclado-opencode.png">Descargar PNG</a> ·
+  <a href="https://github.com/Giulianovfz/Giulianovfz/blob/main/images/atajos-teclado-opencode.svg">Descargar SVG</a>
 </p>
 
 <p align="center">
